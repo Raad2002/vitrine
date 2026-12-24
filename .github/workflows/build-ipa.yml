@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       ipa_url:
-        description: "Direct link to a decrypted Spotify IPA"
+        description: "https://github.com/Raad2002/vitrine/releases/download/spo/com.spotify.client-9.2.4-Decrypted.ipa"
         required: true
         type: string
       upload_method:
